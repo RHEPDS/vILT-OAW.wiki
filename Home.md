@@ -20,3 +20,7 @@ Delete KubeAdmin
 
 oc delete secrets kubeadmin -n kube-system
 
+## install-config creation tool
+
+https://github.com/alfbach/o-i-creation 
+
