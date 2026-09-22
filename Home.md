@@ -1,24 +1,13 @@
-Shutdown OCP Cluster
+## RedHat Tools - Links
 
-1.) renew certificate
++ https://console.redhat.com/openshift/migration-advisor/assessments
++ https://console.redhat.com/openshift/migration-advisor/assessments/create
 
-oc -n openshift-kube-apiserver-operator get secret kube-apiserver-to-kubelet-signer -o jsonpath='{.metadata.annotations.auth\.openshift\.io/certificate-not-after}'
+## RW Analytic tools
 
-Then :
-
-for node in $(./oc get nodes -o jsonpath='{.items[*].metadata.name}'); do ./oc debug node/${node} -- chroot /host shutdown -h 1; done 
-  --insecure-skip-tls-verify=true
-
-
-Enable local Registry:
-
-./oc patch configs.imageregistry.operator.openshift.io cluster --type merge --patch '{"spec":{"managementState":"Managed"}}'
-
-./oc patch configs.imageregistry.operator.openshift.io cluster --type merge --patch '{"spec":{"storage":{"emptyDir":{}}}}'
-
-Delete KubeAdmin
-
-oc delete secrets kubeadmin -n kube-system
++ https://github.com/alfbach/amt
++ https://github.com/alfbach/AnalytX
++ https://github.com/alfbach/vmanalytic
 
 ## install-config creation tool
 
