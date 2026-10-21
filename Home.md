@@ -21,4 +21,8 @@ Then :
 
 + oc delete secrets kubeadmin -n kube-system
 
+### OpenShift Install-config creation Tool
+
++ https://github.com/alfbach/o-i-creation
+
 
