@@ -25,4 +25,14 @@ Then :
 
 + https://github.com/alfbach/o-i-creation
 
+### Link to whats new in OpenShift 5
+
++ https://www.redhat.com/en/whats-new-red-hat-openshift
+
+### e_book about gitops
+
++ https://developers.redhat.com/e-books/getting-gitops-practical-platform-openshift-argo-cd-and-tekton
+
++ https://developers.redhat.com/e-books/path-gitops
+
 
