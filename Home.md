@@ -1,15 +1,6 @@
-#### Shutdown OCP Cluster
+### What´s New in OpenShift 5 Video
 
-1.) renew certificate
-
-+ oc -n openshift-kube-apiserver-operator get secret kube-apiserver-to-kubelet-signer -o jsonpath='{.metadata.annotations.auth\.openshift\.io/certificate-not-after}'
-
-Then :
-
-+ for node in $(./oc get nodes -o jsonpath='{.items[*].metadata.name}'); do ./oc debug node/${node} -- chroot /host shutdown -h 1; done 
-  
---insecure-skip-tls-verify=true
-
++ https://www.youtube.com/watch?v=StFGncyGiCc&t=1340s
 
 ### Enable local Registry:
 
