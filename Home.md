@@ -16,9 +16,6 @@
 
 + https://github.com/alfbach/o-i-creation
 
-### Link to whats new in OpenShift 5
-
-+ https://www.redhat.com/en/whats-new-red-hat-openshift
 
 ### e_book about gitops
 
