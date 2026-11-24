@@ -23,4 +23,6 @@
 
 + https://developers.redhat.com/e-books/path-gitops
 
+#### Aetheris - OpenShift Role Miner & Modeling
 
+https://github.com/alfbach/aetheris
